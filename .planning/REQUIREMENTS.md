@@ -150,12 +150,85 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
+| AGNT-01 | Phase 1 | Pending |
+| AGNT-02 | Phase 1 | Pending |
+| AGNT-03 | Phase 1 | Pending |
+| AGNT-04 | Phase 1 | Pending |
+| AGNT-05 | Phase 1 | Pending |
+| AGNT-06 | Phase 1 | Pending |
+| AGNT-07 | Phase 10 | Pending |
+| SPEC-01 | Phase 3 | Pending |
+| SPEC-02 | Phase 2 | Pending |
+| SPEC-03 | Phase 2 | Pending |
+| SPEC-04 | Phase 2 | Pending |
+| SPEC-05 | Phase 3 | Pending |
+| REC-01 | Phase 3 | Pending |
+| REC-02 | Phase 3 | Pending |
+| REC-03 | Phase 3 | Pending |
+| REC-04 | Phase 5 | Pending |
+| REC-05 | Phase 3 | Pending |
+| REC-06 | Phase 5 | Pending |
+| REC-07 | Phase 5 | Pending |
+| EDIT-01 | Phase 5 | Pending |
+| EDIT-02 | Phase 2 | Pending |
+| EDIT-03 | Phase 5 | Pending |
+| EDIT-04 | Phase 5 | Pending |
+| EDIT-05 | Phase 5 | Pending |
+| EDIT-06 | Phase 2 | Pending |
+| EDIT-07 | Phase 2 | Pending |
+| EDIT-08 | Phase 5 | Pending |
+| EDIT-09 | Phase 5 | Pending |
+| EDIT-10 | Phase 4 | Pending |
+| ENV-01 | Phase 3 | Pending |
+| ENV-02 | Phase 3 | Pending |
+| ENV-03 | Phase 3 | Pending |
+| ENV-04 | Phase 9 | Pending |
+| GIT-01 | Phase 1 | Pending |
+| GIT-02 | Phase 4 | Pending |
+| GIT-03 | Phase 4 | Pending |
+| GIT-04 | Phase 4 | Pending |
+| GIT-05 | Phase 4 | Pending |
+| GIT-06 | Phase 4 | Pending |
+| GIT-07 | Phase 4 | Pending |
+| GIT-08 | Phase 1 | Pending |
+| AI-01 | Phase 7 | Pending |
+| AI-02 | Phase 6 | Pending |
+| AI-03 | Phase 6 | Pending |
+| AI-04 | Phase 6 | Pending |
+| AI-05 | Phase 6 | Pending |
+| AI-06 | Phase 6 | Pending |
+| AI-07 | Phase 6 | Pending |
+| AI-08 | Phase 6 | Pending |
+| AI-09 | Phase 6 | Pending |
+| AI-10 | Phase 7 | Pending |
+| AI-11 | Phase 7 | Pending |
+| AI-12 | Phase 7 | Pending |
+| AI-13 | Phase 6 | Pending |
+| AI-14 | Phase 6 | Pending |
+| AI-15 | Phase 7 | Pending |
+| SRV-01 | Phase 8 | Pending |
+| SRV-02 | Phase 8 | Pending |
+| SRV-03 | Phase 8 | Pending |
+| SRV-04 | Phase 8 | Pending |
+| SRV-05 | Phase 8 | Pending |
+| SRV-06 | Phase 8 | Pending |
+| RUN-01 | Phase 8 | Pending |
+| RUN-02 | Phase 9 | Pending |
+| RUN-03 | Phase 9 | Pending |
+| RUN-04 | Phase 9 | Pending |
+| RUN-05 | Phase 9 | Pending |
+| RUN-06 | Phase 9 | Pending |
+| RUN-07 | Phase 8 | Pending |
+| RUN-08 | Phase 8 | Pending |
+| RUN-09 | Phase 9 | Pending |
+| RUN-10 | Phase 9 | Pending |
+| RUN-11 | Phase 9 | Pending |
 
 **Coverage:**
 - v1 requirements: 73 total
-- Mapped to phases: 0
-- Unmapped: 73 ⚠️
+- Mapped to phases: 73
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-12-18*
-*Last updated: 2026-12-18 after initial definition*
+*Last updated: 2026-12-18 after roadmap creation*
