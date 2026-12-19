@@ -27,7 +27,7 @@ A tester can create and fix a test without writing code, and the result is a sta
 - [ ] Specs edited by hand in VS Code reload correctly in the visual editor (bidirectional)
 
 **AI providers (bring your own AI)**
-- [ ] One provider interface; v1 ships three CLI providers: `claude -p`, `codex exec`, `copilot -p`
+- [ ] One provider interface; v1 ships three CLI providers (`claude -p`, `codex exec`, `copilot -p`) plus Anthropic/OpenAI API-key mode; Codex is experimental until its MCP-in-exec check passes
 - [ ] The agent detects which CLIs are installed, checks they're logged in, and lets the user pick one; AI is optional, so Relay still works for recording, editing and running with no provider set up
 - [ ] Browser actions are exposed to the AI through a local MCP server driving the same Playwright session the human sees
 - [ ] Test passwords are referenced, never put into AI prompts
@@ -56,10 +56,11 @@ A tester can create and fix a test without writing code, and the result is a sta
 
 ### Out of Scope
 
-- Server login/SSO in v1 — next milestone adds Microsoft Entra ID SSO; v1 server assumes a trusted network
+- Server login/SSO in v1 — v1 uses a shared team secret over HTTPS; next milestone adds Microsoft Entra ID SSO
 - Shared (team) credential vault — deferred until Entra SSO exists; an unauthenticated server must not hold shared secrets. Planned model: each credential is marked shared (server vault, encrypted) or private (OS keychain)
 - Multi-tenant orgs, billing, signup — first users are one team
-- API-key providers (OpenAI, Anthropic, Azure OpenAI) and local models (Ollama, LM Studio) — the provider interface supports them, but v1 ships the three CLIs
+- Azure OpenAI and local models (Ollama, LM Studio) — the provider interface supports them; v1 ships the three CLIs + Anthropic/OpenAI API keys
+- Safari/Firefox for the studio — loopback connection unreliable there; v1 studio is Chrome/Edge only
 - Azure DevOps / GitLab / Bitbucket integration — team is on GitHub
 - Per-task AI provider routing and org-level AI policy — later
 - Visual conflict resolution UI — v1 relies on advisory locks + Git; visual merge comes later
@@ -95,7 +96,11 @@ A tester can create and fix a test without writing code, and the result is a sta
 | Direct browser↔agent link for interactive work (pairing + origin checks) | Code and browser sessions never pass through the server; offline mode becomes possible | — Pending |
 | Bring your own AI: CLI providers (claude/codex/copilot) first | Reuse subscriptions the team already has; AI is optional | — Pending |
 | AI at authoring time only; deterministic execution | Cost, repeatability, no assertions quietly "healed" into passing | — Pending |
-| No server auth in v1; Entra SSO next | Speed to a working v1; trusted-network deployment | ⚠️ Revisit |
+| No user login in v1; shared team secret + HTTPS; Entra SSO next | Unauthenticated server + runners would be RCE; HTTPS needed for Chrome loopback access | ⚠️ Revisit |
+| GitHub Actions runs started by the user's own agent; scheduled Actions via repo `schedule:` cron | No GitHub secret on a server without user login | — Pending |
+| API-key mode alongside CLI providers | Vendors point builders to API keys; contractually clean fallback | — Pending |
+| Studio supports Chrome/Edge only in v1 | Chrome Local Network Access is predictable; Safari/Firefox are not | — Pending |
+| Execution agents run only signed, closed-schema jobs for locally allowlisted repos | Prevents the server becoming a remote code execution channel | — Pending |
 | Shared credential vault deferred until SSO | Unauthenticated server must not hold shared secrets | — Pending |
 | Remote runs via both execution agents and GitHub Actions | Team wants both paths | — Pending |
 
